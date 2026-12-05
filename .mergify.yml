@@ -4,3 +4,9 @@ queue_rules:
       - base = main
     merge_conditions: []
     merge_method: merge
+commands_restrictions:
+  queue:
+    conditions:
+      - or:
+          - sender-permission >= write
+          - sender = mu4576-att
